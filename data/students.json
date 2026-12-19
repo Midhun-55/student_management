@@ -10,5 +10,11 @@
         "name": "Adhith",
         "age": 22,
         "dept": "Mech"
+    },
+    {
+        "sid": "03",
+        "name": "Vinay",
+        "age": 17,
+        "dept": "Bio Tech"
     }
 ]
