@@ -1,0 +1,14 @@
+[
+    {
+        "sid": "01",
+        "name": "Midhun",
+        "age": 21,
+        "dept": "CSBS"
+    },
+    {
+        "sid": "02",
+        "name": "Adhith",
+        "age": 22,
+        "dept": "Mech"
+    }
+]
